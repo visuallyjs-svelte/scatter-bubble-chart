@@ -2,7 +2,7 @@ export default {
     title:{
         text:"Sugar/Fat consumption"
     },
-    url:"https://static.visuallyjs.com/data/chart/sugar-fat-obesity.json",
+    url:"/data/chart/sugar-fat-obesity.json",
     series:[
         {
             yAxisField:"sugar",

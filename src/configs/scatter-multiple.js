@@ -2,7 +2,7 @@ export default {
     title:{
         text:"Multi-series scatter chart"
     },
-    url:"https://static.visuallyjs.com/data/chart/sugar-fat-obesity.json",
+    url:"/data/chart/sugar-fat-obesity.json",
     series:[
         {
             xAxisField:"sugar",

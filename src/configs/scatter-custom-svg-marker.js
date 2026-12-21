@@ -5,7 +5,7 @@ export default {
   title:{
     text:"Scatter chart with custom marker"
   },
-  url:"https://static.visuallyjs.com/data/chart/sugar-fat-obesity.json",
+  url:"/data/chart/sugar-fat-obesity.json",
   series:[
     {
       xAxisField:"sugar",

@@ -1,9 +1,9 @@
-# Scatter & Bubble charts - VisuallyJs React
+# Scatter and bubble charts in Svelte
 
-Scatter and Bubble charts are data visualization tools used to show the relationship between different variables. A scatter chart plots individual data points on a two-dimensional plane, while a bubble chart adds a third dimension by varying the size of the points. They are ideal for identifying correlations, clusters, and outliers in complex datasets.
+Compare paired observations and encode a third value with marker size.
 
-https://visuallyjs.com/demonstrations/scatter-bubble-chart
+Run `npm install` and `npm run dev` in this directory. Open the address printed by Vite. Run `npm run build` for a production build and `npm run preview` to serve it locally.
 
-## Screenshot
+Compare the basic bubble example with the scatter example. Position encodes two observations and bubble size adds a third.
 
-![Scatter and bubble charts screenshot](https://static.visuallyjs.com/img/app-card/scatter-bubble-chart-2400.png)
+See the [implementation guide](ABOUT.md) for the data model, source files and extension points.
