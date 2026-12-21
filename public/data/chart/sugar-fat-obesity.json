@@ -1,0 +1,24 @@
+[
+  { "sugar": 95, "fat": 95, "obesity": 13.8, "name": "BE", "country": "Belgium", "continent": "Europe" },
+  { "sugar": 86.5, "fat": 102.9, "obesity": 14.7, "name": "DE", "country": "Germany", "continent": "Europe" },
+  { "sugar": 80.8, "fat": 91.5, "obesity": 15.8, "name": "FI", "country": "Finland", "continent": "Europe" },
+  { "sugar": 80.4, "fat": 102.5, "obesity": 12, "name": "NL", "country": "Netherlands", "continent": "Europe" },
+  { "sugar": 80.3, "fat": 86.1, "obesity": 11.8, "name": "SE", "country": "Sweden", "continent": "Europe" },
+  { "sugar": 78.4, "fat": 70.1, "obesity": 16.6, "name": "ES", "country": "Spain", "continent": "Europe" },
+  { "sugar": 74.2, "fat": 68.5, "obesity": 14.5, "name": "FR", "country": "France", "continent": "Europe" },
+  { "sugar": 73.5, "fat": 83.1, "obesity": 10, "name": "NO", "country": "Norway", "continent": "Europe" },
+  { "sugar": 71, "fat": 93.2, "obesity": 24.7, "name": "UK", "country": "United Kingdom", "continent": "Europe" },
+  { "sugar": 69.2, "fat": 57.6, "obesity": 10.4, "name": "IT", "country": "Italy", "continent": "Europe" },
+  { "sugar": 68.6, "fat": 20, "obesity": 16, "name": "RU", "country": "Russia", "continent": "Europe" },
+  {
+    "sugar": 65.5,
+    "fat": 126.4,
+    "obesity": 35.3,
+    "name": "US",
+    "country": "United States",
+    "continent": "North Americas"
+  },
+  { "sugar": 65.4, "fat": 50.8, "obesity": 28.5, "name": "HU", "country": "Hungary", "continent": "Europe" },
+  { "sugar": 63.4, "fat": 51.8, "obesity": 15.4, "name": "PT", "country": "Portugal", "continent": "Europe" },
+  { "sugar": 64, "fat": 82.9, "obesity": 31.3, "name": "NZ", "country": "New Zealand", "continent": "Oceania" }
+]
