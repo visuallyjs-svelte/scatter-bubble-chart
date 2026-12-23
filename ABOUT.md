@@ -8,6 +8,8 @@ ready: true
 
 Explore six interactive scatter and bubble chart examples featuring multiple data series, inverted axes, variable bubble sizes, custom SVG markers, individual data point markers using national flags, crosshairs and interactive tooltips.
 
+> **For coding agents.** This guide explains how the starter works and where to make changes. If you already have it running, jump to [Architecture](#architecture).
+
 ## Architecture
 
 Each gallery entry pairs a chart type with its own series and data source. A scatter point uses two measurements for position. A bubble adds a third measurement to determine size.
